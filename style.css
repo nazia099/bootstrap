@@ -1,0 +1,15 @@
+h1{
+    background-color: #F3E568;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+}
+h2{
+    background-color: #CCE8EB;
+}
+p{
+    background-color: #1D59B4;
+    color: white;
+    font-size: 30px;
+}
